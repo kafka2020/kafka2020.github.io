@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light" data-lang="ru">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Андрей Шинкарев — CV</title>
+  <meta name="description" content="Шинкарев Андрей Алексеевич — инженер, специалист техподдержки. 8+ лет опыта в IT и инженерных позициях. Java, Spring Boot, Linux, SQL.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <button class="ctrl-btn btn-outline" id="pdfBtn" onclick="triggerPrint()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="11" x2="12" y2="17"/><polyline points="9 14 12 17 15 14"/>
+      </svg>
+      <span data-i="pdf">Скачать PDF</span>
+    </button>
+    <button class="ctrl-btn btn-outline lang-toggle" id="langBtn" onclick="toggleLang()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10A15.3 15.3 0 0 1 12 2z"/>
+      </svg>
+      <span id="langLabel">EN</span>
+    </button>
+    <button class="ctrl-btn btn-outline" id="themeBtn" onclick="toggleTheme()">
+      <svg id="iconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none">
+        <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+      </svg>
+      <svg id="iconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+      </svg>
+      <span data-i="theme">Тёмная</span>
+    </button>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <section class="hero">
+    <div class="anim anim-d1">
+      <div class="name">Андрей Шинкарев</div>
+      <div class="role" data-i="role">Инженер · Техническая поддержка · Junior Java · Путь в DevOps</div>
+      <p class="summary" data-i="summary">
+        Инженер с 8+ годами опыта в IT- и инженерных позициях: от обслуживания компьютерной техники и оргтехники в государственных и коммерческих организациях до проектирования в САПР и работы с клиентами в Яндексе и Тинькофф Банке. Развиваюсь в Java-разработке (Netology, ЮФУ) и ищу позицию техподдержки L1/L2 с ростом в сторону разработки или DevOps.
+      </p>
+    </div>
+    <div class="hero-meta anim anim-d2">
+      <div class="meta-list">
+        <div><span class="meta-label" data-i="location-lbl">Локация</span> <span data-i="location-val">Ставрополь, Россия</span></div>
+        <div><span class="meta-label">Email</span> <a href="mailto:shinkarev89@gmail.com">shinkarev89@gmail.com</a></div>
+        <div><span class="meta-label" data-i="phone-lbl">Телефон</span> <a href="tel:+79887492922">+7 (988) 749-29-22</a></div>
+        <div><span class="meta-label">GitHub</span> <a href="https://github.com/kafka2020" target="_blank" rel="noopener">github.com/kafka2020</a></div>
+      </div>
+      <div class="status"><span class="dot"></span><span data-i="open">Открыт к предложениям</span></div>
+    </div>
+  </section>
+</header>
+
+<!-- MAIN -->
+<main class="wrap">
+  <section class="grid">
+
+    <!-- LEFT -->
+    <div class="stack">
+
+      <article class="card anim anim-d3">
+        <div class="card-title" data-i="t-about">О себе</div>
+        <div class="card-body">
+          <p class="lead" data-i="about">
+            Спокойно работаю с запросами пользователей, ищу причину проблемы и довожу решение до результата. За 8 лет инженерной работы прошёл путь от лаборанта и регулировщика РЭА до ведущего инженера и представителя банка. Хорошо чувствую связку поддержки и инженерного подхода: от диагностики оборудования и электронного документооборота до автоматизации рутинных задач.
+          </p>
+        </div>
+      </article>
+
+      <article class="card anim anim-d4">
+        <div class="card-title" data-i="t-exp">Опыт работы — более 8 лет</div>
+        <div class="card-body">
+
+          <div class="item">
+            <div class="item-head">
+              <div class="item-title" data-i="exp1-title">Ведущий инженер</div>
+              <div class="item-date" data-i="exp1-date">Январь 2024 — Июнь 2024</div>
+            </div>
+            <div class="item-subtitle" data-i="exp1-sub">Невинномысский филиал ФГБУ «Управление „Ставропольмелиоводхоз“»</div>
+            <ul class="clean">
+              <li data-i="exp1-1">Составление отчётной документации.</li>
+              <li data-i="exp1-2">Электронный документооборот.</li>
+              <li data-i="exp1-3">Обслуживание компьютерной техники и оргтехники.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <div class="item-head">
+              <div class="item-title" data-i="exp2-title">Оператор 1 категории · поддержка бизнеса</div>
+              <div class="item-date" data-i="exp2-date">Август 2021 — Октябрь 2021</div>
+            </div>
+            <div class="item-subtitle" data-i="exp2-sub">ООО «Яндекс» — Группа операторов России (B2B)</div>
+            <ul class="clean">
+              <li data-i="exp2-1">Привлечение новых B2B-клиентов.</li>
+              <li data-i="exp2-2">Работа в системе тикетов и трекинге задач.</li>
+              <li data-i="exp2-3">Работа по совместительству.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <div class="item-head">
+              <div class="item-title" data-i="exp3-title">Представитель банка</div>
+              <div class="item-date" data-i="exp3-date">Июнь 2019 — Май 2021</div>
+            </div>
+            <div class="item-subtitle" data-i="exp3-sub">Тинькофф Банк, Невинномысск</div>
+            <ul class="clean">
+              <li data-i="exp3-1">Командировки по Ставропольскому и Краснодарскому краю.</li>
+              <li data-i="exp3-2">Встречи с клиентами, доставка продукции компании.</li>
+              <li data-i="exp3-3">Консультирование клиентов по вопросам продуктов банка.</li>
+              <li data-i="exp3-4">Подключение дополнительных услуг.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <div class="item-head">
+              <div class="item-title" data-i="exp4-title">Инженер-конструктор</div>
+              <div class="item-date" data-i="exp4-date">Декабрь 2015 — Май 2017</div>
+            </div>
+            <div class="item-subtitle" data-i="exp4-sub">ОАО «Невинномысский электромеханический завод»</div>
+            <ul class="clean">
+              <li data-i="exp4-1">Проектирование деталей и сборочных единиц технологического оборудования.</li>
+              <li data-i="exp4-2">Проектирование технологической оснастки (штампы, приспособления).</li>
+              <li data-i="exp4-3">3D-моделирование в САПР T-FLEX CAD.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <div class="item-head">
+              <div class="item-title" data-i="exp5-title">Инженер отделения профилактики пожаров</div>
+              <div class="item-date" data-i="exp5-date">Сентябрь 2014 — Сентябрь 2015</div>
+            </div>
+            <div class="item-subtitle" data-i="exp5-sub">ФГКУ «4 отряд федеральной противопожарной службы по Ставропольскому краю»</div>
+            <ul class="clean">
+              <li data-i="exp5-1">Составление отчётных документов и электронный документооборот.</li>
+              <li data-i="exp5-2">Обслуживание компьютерной техники и оргтехники.</li>
+              <li data-i="exp5-3">Установка систем записи телефонных разговоров и ВКС.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <div class="item-head">
+              <div class="item-title" data-i="exp6-title">Оператор ЭВМ, программист</div>
+              <div class="item-date" data-i="exp6-date">Июль 2012 — Февраль 2014</div>
+            </div>
+            <div class="item-subtitle" data-i="exp6-sub">МБУЗ Стоматологическая поликлиника, Невинномысск</div>
+            <ul class="clean">
+              <li data-i="exp6-1">Формирование базы данных пациентов.</li>
+              <li data-i="exp6-2">Сопровождение «электронной регистратуры».</li>
+              <li data-i="exp6-3">Обслуживание компьютерной техники и оргтехники.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <div class="item-head">
+              <div class="item-title" data-i="exp7-title">Регулировщик РЭА и приборов</div>
+              <div class="item-date" data-i="exp7-date">2008, 2011 — 2012</div>
+            </div>
+            <div class="item-subtitle" data-i="exp7-sub">Концерн «Энергомера», Невинномысск</div>
+            <ul class="clean">
+              <li data-i="exp7-1">Электрическая регулировка, проверка и испытание сборочных единиц электромеханических приборов.</li>
+              <li data-i="exp7-2">Программирование микроконтроллеров.</li>
+              <li data-i="exp7-3">Ремонт электромеханических приборов.</li>
+            </ul>
+          </div>
+
+        </div>
+      </article>
+
+      <article class="card anim anim-d5">
+        <div class="card-title" data-i="t-proj">Проекты</div>
+        <div class="card-body">
+          <div class="item project">
+            <div class="item-title">
+              <a href="https://github.com/kafka2020/hw_nosql" target="_blank">REST API + MongoDB</a>
+            </div>
+            <div class="stackline">Java · Spring Boot · MongoDB · Maven · Docker</div>
+            <p data-i="proj1">Учебный backend-проект с CRUD-операциями, документной моделью User и обработкой ошибок через GlobalExceptionHandler.</p>
+          </div>
+          <div class="item project">
+            <div class="item-title">
+              <a href="https://github.com/kafka2020/todo-app-cicd" target="_blank" data-i="proj2-title">TODO App — CI/CD</a>
+            </div>
+            <div class="stackline">Java · Spring Boot · Docker · GitHub Actions · Maven</div>
+            <p data-i="proj2">REST API для управления задачами с полным CI/CD пайплайном: сборка Maven, публикация образа в Docker Hub и автодеплой на VM по SSH через GitHub Actions.</p>
+          </div>
+          <div class="item project">
+            <div class="item-title">
+              <a href="https://rolling-scopes-school.github.io/kafka2020-JSFEPRESCHOOL2026Q1/christmas-shop" target="_blank">Christmas Shop</a>
+            </div>
+            <div class="stackline">HTML · CSS · JavaScript</div>
+            <p data-i="proj3">Лендинг, свёрстанный с нуля без UI-фреймворков, с адаптацией под разные размеры экрана.</p>
+          </div>
+          <div class="item project">
+            <div class="item-title">
+              <a href="https://github.com/kafka2020/hw_monitoring_spring" target="_blank" data-i="proj4-title">Monitoring Stack</a>
+            </div>
+            <div class="stackline">Spring Boot · Prometheus · Grafana · Docker Compose</div>
+            <p data-i="proj4">Стек мониторинга Spring Boot приложения: метрики через Prometheus, визуализация в Grafana, поднимается одной командой через docker-compose.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="card anim anim-d6">
+        <div class="card-title" data-i="t-goal">Карьерный фокус</div>
+        <div class="card-body">
+          <div class="goal-box">
+            <span data-i="goal">Ищу позицию техподдержки L1/L2 или support engineer, где смогу приносить пользу уже сейчас за счёт инженерного бэкграунда и параллельно усиливать стек: Java, Spring Boot, Docker, Linux, SQL и автоматизацию.</span>
+            <div class="path">
+              <span class="step" data-i="s1">Support L1/L2</span><span class="arrow">→</span>
+              <span class="step" data-i="s2">Junior Developer</span><span class="arrow">→</span>
+              <span class="step" data-i="s3">Java / DevOps</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article id="blog-section" class="card anim anim-d8" style="display:none;">
+        <div class="card-title" data-i="t-blog">Блог</div>
+        <div class="card-body">
+          <div id="blog-list-wrap">
+            <div id="blog-list"><p class="blog-empty" data-i="blog-loading">Загрузка...</p></div>
+          </div>
+          <div id="blog-detail"></div>
+        </div>
+      </article>
+
+      <article class="card anim anim-d7">
+        <div class="card-title" data-i="t-contact">Связаться со мной</div>
+        <div class="card-body">
+          <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="f065349e-f705-48cd-b515-a20550f4d066">
+            <input type="hidden" name="subject" value="Новое сообщение с CV-сайта">
+            <div class="field">
+              <label for="fname" data-i="f-name">Имя</label>
+              <input id="fname" name="name" type="text" required>
+            </div>
+            <div class="field">
+              <label for="femail">Email</label>
+              <input id="femail" name="email" type="email" required>
+            </div>
+            <div class="field full">
+              <label for="fsubj" data-i="f-subj">Тема</label>
+              <input id="fsubj" name="subject" type="text" required>
+            </div>
+            <div class="field full">
+              <label for="fmsg" data-i="f-msg">Сообщение</label>
+              <textarea id="fmsg" name="message"></textarea>
+            </div>
+            <div class="field full" style="display:flex;gap:12px;flex-wrap:wrap;">
+              <button class="btn" type="submit">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                <span data-i="f-send">Отправить</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- RIGHT SIDEBAR -->
+    <aside class="stack">
+
+      <article class="card anim anim-d3">
+        <div class="card-title" data-i="t-skills">Навыки</div>
+        <div class="card-body side-list">
+          <div class="side-block">
+            <div class="side-label" data-i="sk-dev">Разработка</div>
+            <div class="tags">
+              <span class="tag">Java</span><span class="tag">Spring Boot</span>
+              <span class="tag">SQL</span><span class="tag">Python</span>
+              <span class="tag">JavaScript</span><span class="tag">HTML/CSS</span>
+              <span class="tag">REST API</span><span class="tag">MongoDB</span>
+            </div>
+          </div>
+          <div class="side-block">
+            <div class="side-label" data-i="sk-tools">Инструменты</div>
+            <div class="tags">
+              <span class="tag">Docker</span><span class="tag">Git / GitHub</span>
+              <span class="tag">Linux</span><span class="tag">Maven</span>
+              <span class="tag">Atlassian Jira</span>
+              <span class="tag" data-i="tag-tts">Системы трекинга задач</span>
+            </div>
+          </div>
+          <div class="side-block">
+            <div class="side-label" data-i="sk-sup">Поддержка и офис</div>
+            <div class="tags">
+              <span class="tag">Linux</span><span class="tag">CLI</span>
+              <!-- <span class="tag">TCP/IP</span><span class="tag">SSH</span> -->
+              <span class="tag" data-i="tag-diag">Диагностика</span>
+              <span class="tag" data-i="tag-doc">Электронный документооборот</span>
+              <span class="tag">MS Office</span>
+              <span class="tag" data-i="tag-orgt">Работа с оргтехникой</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card anim anim-d4">
+        <div class="card-title" data-i="t-edu">Образование</div>
+        <div class="card-body side-list side-text">
+          <div class="side-block">
+            <p><strong data-i="edu1-org">Южный федеральный университет</strong><br><span data-i="edu1">Институт компьютерных технологий и информационной безопасности · 09.03.01 «Информатика и вычислительная техника»</span></p>
+            <p class="muted"><span data-i="edu1-date">Окончание — 2029, заочно</span></p>
+          </div>
+          <div class="side-block">
+            <p><strong>Netology</strong><br><span data-i="edu2">Курс «Java-разработчик»</span></p>
+            <p class="muted">2024 — <span data-i="present">настоящее время</span></p>
+          </div>
+          <div class="side-block">
+            <p><strong data-i="edu3-org">Ставропольский государственный аграрный университет</strong><br><span data-i="edu3">Разработка веб-приложений по стандарту WorldSkills «Веб-дизайн и разработка»</span></p>
+            <p class="muted">2021</p>
+          </div>
+          <div class="side-block">
+            <p><strong data-i="edu4-org">Северо-Кавказский федеральный университет</strong><br><span data-i="edu4">Электропривод и автоматика промышленных установок</span></p>
+            <p class="muted">2011</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="card anim anim-d5">
+        <div class="card-title" data-i="t-lang">Языки</div>
+        <div class="card-body side-list side-text">
+          <div class="side-block"><p data-i="l1n">Русский</p><p class="muted" data-i="l1l">Родной</p></div>
+          <div class="side-block"><p data-i="l2n">Английский</p><p class="muted" data-i="l2l">A2 — элементарный, чтение технической документации</p></div>
+        </div>
+      </article>
+
+      <article class="card anim anim-d6">
+        <div class="card-title" data-i="t-soft">Личные качества</div>
+        <div class="card-body">
+          <div class="tags">
+            <span class="tag" data-i="soft1">Коммуникабельность</span>
+            <span class="tag" data-i="soft2">Самообучение</span>
+            <span class="tag" data-i="soft3">Ответственность</span>
+            <span class="tag" data-i="soft4">Внимательность к деталям</span>
+            <span class="tag" data-i="soft5">Многозадачность</span>
+            <span class="tag" data-i="soft6">Терпение с пользователями</span>
+          </div>
+        </div>
+      </article>
+
+    </aside>
+  </section>
+</main>
+
+<footer style="padding:0 0 40px;">
+  <div class="wrap" style="color:var(--muted);font-size:.88rem;" data-i="footer">
+    © 2026 Андрей Шинкарев
+  </div>
+</footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
